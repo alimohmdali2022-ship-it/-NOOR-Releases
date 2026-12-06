@@ -2,23 +2,20 @@
 
 **NOOR | نور** is a Windows desktop companion for daily adhkar, Quran reading and recitation, hadith lookup, prayer times and adhan, reminders, and an informational AI assistant.
 
+**Official website:** https://noor-official-seven.vercel.app/
+
 This is the **public binary-distribution repository only**. The application source code and development history remain in the private `NOOR` repository. Do not add source files, `.env` files, API keys, deployment credentials, private screenshots, or development dumps here.
 
 ## Latest release
 
-The first public release is prepared as **v1.0.0**. The release assets must be attached to the GitHub Release before the stable download links work.
+**NOOR v1.0.0 is published.** Download the Windows packages from the release page:
 
-- **Windows 10 x64 and Windows 11 x64 installer:** `NOOR-Setup-x64.exe`
-- **Windows 10 x64 and Windows 11 x64 portable package:** `NOOR-Windows-x64-portable.zip`
-- **Integrity file:** `SHA256SUMS.txt`
+- **Windows 10 x64 and Windows 11 x64 installer:** [NOOR-Setup-x64.exe](https://github.com/alimohmdali2022-ship-it/-NOOR-Releases/releases/latest/download/NOOR-Setup-x64.exe)
+- **Windows 10 x64 and Windows 11 x64 portable package:** [NOOR-Windows-x64-portable.zip](https://github.com/alimohmdali2022-ship-it/-NOOR-Releases/releases/latest/download/NOOR-Windows-x64-portable.zip)
+- **Integrity file:** [SHA256SUMS.txt](https://github.com/alimohmdali2022-ship-it/-NOOR-Releases/releases/latest/download/SHA256SUMS.txt)
+- **All releases:** https://github.com/alimohmdali2022-ship-it/-NOOR-Releases/releases
 
 Windows 11 is 64-bit only. The current NOOR desktop stack uses PySide6/Qt for Windows x86-64; official Qt for Python does not provide a 32-bit x86 Windows build. Therefore, this release does **not** include a 32-bit Windows executable. Do not try to run the x64 package on 32-bit Windows.
-
-When v1.0.0 is published, these links will work:
-
-- Installer: <https://github.com/alimohmdali2022-ship-it/-NOOR-Releases/releases/latest/download/NOOR-Setup-x64.exe>
-- Portable ZIP: <https://github.com/alimohmdali2022-ship-it/-NOOR-Releases/releases/latest/download/NOOR-Windows-x64-portable.zip>
-- All releases: <https://github.com/alimohmdali2022-ship-it/-NOOR-Releases/releases>
 
 ## Requirements
 
